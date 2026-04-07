@@ -1,12 +1,12 @@
 // --- CONFIGURATION ---
-const TMDB_API_KEY = 'VOTRE_CLE_API_TMDB';
+const TMDB_API_KEY = '79847b768c061688043ddbfac481e74b';
 const firebaseConfig = {
-    apiKey: "VOTRE_API_KEY",
-    authDomain: "VOTRE_PROJECT.firebaseapp.com",
-    projectId: "VOTRE_PROJECT_ID",
-    storageBucket: "VOTRE_PROJECT.appspot.com",
-    messagingSenderId: "VOTRE_ID",
-    appId: "VOTRE_APP_ID"
+    apiKey: "AIzaSyBOuBdVrKjmamI6lbh4233ix3CwtgQl_MQ",
+    authDomain: "club-rhizome.firebaseapp.com",
+    projectId: "club-rhizome",
+    storageBucket: "club-rhizome.firebasestorage.app",
+    messagingSenderId: "696897437925",
+    appId: "1:696897437925:web:75d861849a5659db45d40c"
 };
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
