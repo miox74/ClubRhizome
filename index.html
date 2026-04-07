@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plex Request - Demandez vos films</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="plex-text">PLEX</span><span class="request-text">REQUEST</span>
+            </div>
+            <div class="search-container" id="search-wrapper">
+                <input type="text" id="movie-search" placeholder="Rechercher un film ou une série..." autocomplete="off">
+                <div id="search-results" class="search-results hidden"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="request-section">
+            <h2>Les plus demandés</h2>
+            <div id="requests-list" class="requests-grid">
+                <div class="loader">Chargement des demandes...</div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
